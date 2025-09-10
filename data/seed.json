@@ -1,0 +1,246 @@
+{
+  "categories": [
+    { "id": "quick-bites", "name": "Quick Bites", "sort": 1, "visible": true },
+    { "id": "pizzas", "name": "Pizzas", "sort": 2, "visible": true },
+    { "id": "wraps", "name": "Wraps & Burgers", "sort": 3, "visible": true },
+    { "id": "salads", "name": "Salads", "sort": 4, "visible": true },
+    { "id": "indian", "name": "Indian Favourites", "sort": 5, "visible": true },
+    { "id": "breakfast", "name": "Breakfast", "sort": 6, "visible": true },
+    { "id": "drinks", "name": "Drinks", "sort": 7, "visible": true },
+    { "id": "desserts", "name": "Desserts", "sort": 8, "visible": true }
+  ],
+  "menuItems": [
+    {
+      "id": "chicken-popcorn",
+      "name": "Chicken Popcorn",
+      "desc": "Crispy bite-sized chicken pieces, perfect for snacking",
+      "price": 8.99,
+      "category": "quick-bites",
+      "tags": ["crispy", "popular"],
+      "available": true,
+      "img": "https://images.pexels.com/photos/2641886/pexels-photo-2641886.jpeg"
+    },
+    {
+      "id": "chicken-nuggets",
+      "name": "Chicken Nuggets",
+      "desc": "Golden crispy chicken nuggets with your choice of sauce",
+      "price": 9.99,
+      "category": "quick-bites",
+      "tags": ["crispy", "kids-favorite"],
+      "available": true,
+      "img": "https://images.pexels.com/photos/2641886/pexels-photo-2641886.jpeg"
+    },
+    {
+      "id": "samosa",
+      "name": "Samosa (2 pcs)",
+      "desc": "Crispy triangular pastry filled with spiced potatoes",
+      "price": 4.99,
+      "category": "quick-bites",
+      "tags": ["vegetarian", "spicy"],
+      "isVeg": true,
+      "spicyLevel": 2,
+      "available": true,
+      "img": "https://images.pexels.com/photos/4449068/pexels-photo-4449068.jpeg"
+    },
+    {
+      "id": "golgappa",
+      "name": "Golgappa (6 pcs)",
+      "desc": "Crispy hollow shells filled with tangy, spicy water",
+      "price": 6.99,
+      "category": "quick-bites",
+      "tags": ["vegetarian", "spicy", "tangy"],
+      "isVeg": true,
+      "spicyLevel": 3,
+      "available": true,
+      "img": "https://images.pexels.com/photos/5560763/pexels-photo-5560763.jpeg"
+    },
+    {
+      "id": "margherita-pizza",
+      "name": "Margherita Pizza",
+      "desc": "Classic pizza with fresh tomato, mozzarella, and basil",
+      "price": 16.99,
+      "category": "pizzas",
+      "tags": ["vegetarian", "classic"],
+      "isVeg": true,
+      "available": true,
+      "img": "https://images.pexels.com/photos/315755/pexels-photo-315755.jpeg"
+    },
+    {
+      "id": "buffalo-chicken-pizza",
+      "name": "Buffalo Chicken Pizza",
+      "desc": "Spicy buffalo chicken with ranch dressing and cheese",
+      "price": 19.99,
+      "category": "pizzas",
+      "tags": ["spicy", "popular"],
+      "spicyLevel": 2,
+      "available": true,
+      "img": "https://images.pexels.com/photos/315755/pexels-photo-315755.jpeg"
+    },
+    {
+      "id": "chicken-wrap",
+      "name": "Grilled Chicken Wrap",
+      "desc": "Grilled chicken with fresh vegetables in a soft tortilla",
+      "price": 12.99,
+      "category": "wraps",
+      "tags": ["healthy", "protein"],
+      "available": true,
+      "img": "https://images.pexels.com/photos/2097090/pexels-photo-2097090.jpeg"
+    },
+    {
+      "id": "crispy-chicken-burger",
+      "name": "Crispy Chicken Burger",
+      "desc": "Crispy fried chicken breast with lettuce, tomato, and mayo",
+      "price": 14.99,
+      "category": "wraps",
+      "tags": ["crispy", "popular"],
+      "available": true,
+      "img": "https://images.pexels.com/photos/1108117/pexels-photo-1108117.jpeg"
+    },
+    {
+      "id": "chicken-caesar",
+      "name": "Chicken Caesar Salad",
+      "desc": "Grilled chicken breast over fresh romaine with Caesar dressing",
+      "price": 13.99,
+      "category": "salads",
+      "tags": ["healthy", "protein"],
+      "available": true,
+      "img": "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg"
+    },
+    {
+      "id": "avocado-quinoa",
+      "name": "Avocado Quinoa Salad",
+      "desc": "Fresh quinoa with avocado, cherry tomatoes, and lime vinaigrette",
+      "price": 12.99,
+      "category": "salads",
+      "tags": ["vegan", "healthy", "gluten-free"],
+      "isVeg": true,
+      "isVegan": true,
+      "available": true,
+      "img": "https://images.pexels.com/photos/1556909/pexels-photo-1556909.jpeg"
+    },
+    {
+      "id": "rajma",
+      "name": "Rajma Rice",
+      "desc": "Classic kidney bean curry served with basmati rice",
+      "price": 11.99,
+      "category": "indian",
+      "tags": ["vegetarian", "comfort-food", "spicy"],
+      "isVeg": true,
+      "spicyLevel": 2,
+      "available": true,
+      "img": "https://images.pexels.com/photos/7625058/pexels-photo-7625058.jpeg"
+    },
+    {
+      "id": "chicken-maggi",
+      "name": "Chicken Maggi",
+      "desc": "Instant noodles cooked with chicken and Indian spices",
+      "price": 9.99,
+      "category": "indian",
+      "tags": ["spicy", "comfort-food"],
+      "spicyLevel": 2,
+      "available": true,
+      "img": "https://images.pexels.com/photos/5560048/pexels-photo-5560048.jpeg"
+    },
+    {
+      "id": "masala-maggi",
+      "name": "Masala Maggi",
+      "desc": "Classic spiced instant noodles with vegetables",
+      "price": 7.99,
+      "category": "indian",
+      "tags": ["vegetarian", "spicy", "comfort-food"],
+      "isVeg": true,
+      "spicyLevel": 2,
+      "available": true,
+      "img": "https://images.pexels.com/photos/5560049/pexels-photo-5560049.jpeg"
+    },
+    {
+      "id": "bagel-cream",
+      "name": "Bagel with Cream Cheese",
+      "desc": "Fresh toasted bagel with rich cream cheese spread",
+      "price": 5.99,
+      "category": "breakfast",
+      "tags": ["vegetarian"],
+      "isVeg": true,
+      "available": true,
+      "img": "https://images.pexels.com/photos/4518843/pexels-photo-4518843.jpeg"
+    },
+    {
+      "id": "cold-coffee",
+      "name": "Cold Coffee",
+      "desc": "Refreshing iced coffee with cream and sugar",
+      "price": 4.99,
+      "category": "drinks",
+      "tags": ["cold", "caffeinated"],
+      "available": true,
+      "img": "https://images.pexels.com/photos/1386754/pexels-photo-1386754.jpeg"
+    },
+    {
+      "id": "virgin-mojito",
+      "name": "Virgin Mojito",
+      "desc": "Fresh mint and lime with sparkling water",
+      "price": 5.99,
+      "category": "drinks",
+      "tags": ["refreshing", "mint", "non-alcoholic"],
+      "available": true,
+      "img": "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg"
+    },
+    {
+      "id": "vanilla-milkshake",
+      "name": "Vanilla Milkshake",
+      "desc": "Creamy vanilla ice cream blended to perfection",
+      "price": 6.99,
+      "category": "drinks",
+      "tags": ["sweet", "creamy"],
+      "available": true,
+      "img": "https://images.pexels.com/photos/1302680/pexels-photo-1302680.jpeg"
+    },
+    {
+      "id": "gulab-jamun",
+      "name": "Gulab Jamun (2 pcs)",
+      "desc": "Sweet milk dumplings soaked in rose syrup",
+      "price": 4.99,
+      "category": "desserts",
+      "tags": ["vegetarian", "sweet", "traditional"],
+      "isVeg": true,
+      "available": true,
+      "img": "https://images.pexels.com/photos/103566/pexels-photo-103566.jpeg"
+    },
+    {
+      "id": "choco-lava",
+      "name": "Choco Lava Cake",
+      "desc": "Warm chocolate cake with molten chocolate center",
+      "price": 7.99,
+      "category": "desserts",
+      "tags": ["vegetarian", "chocolate", "warm"],
+      "isVeg": true,
+      "available": true,
+      "img": "https://images.pexels.com/photos/4099235/pexels-photo-4099235.jpeg"
+    },
+    {
+      "id": "ice-cream-sandwich",
+      "name": "Ice Cream Sandwich",
+      "desc": "Classic ice cream between two chocolate cookies",
+      "price": 1.00,
+      "category": "desserts",
+      "tags": ["vegetarian", "cold", "budget"],
+      "isVeg": true,
+      "available": true,
+      "img": "https://images.pexels.com/photos/45202/brownie-dessert-cake-sweet-45202.jpeg"
+    }
+  ],
+  "specials": [
+    {
+      "id": "weekend-special",
+      "title": "Weekend Pizza Special",
+      "desc": "Buy any large pizza and get 20% off your second pizza",
+      "start": "2024-01-01",
+      "end": "2024-12-31"
+    },
+    {
+      "id": "happy-hour",
+      "title": "Happy Hour Drinks",
+      "desc": "50% off all cold beverages from 3-5 PM daily",
+      "start": "2024-01-01"
+    }
+  ]
+}
